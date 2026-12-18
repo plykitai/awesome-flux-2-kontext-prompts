@@ -1,0 +1,44 @@
+{
+  "schema_version": "plykit-awesome-prompts-v1",
+  "repo_name": "awesome-flux-2-kontext-prompts",
+  "model_slug": "flux-2",
+  "official_model_name": "Black Forest Labs FLUX.2 / Kontext Pro",
+  "official_maker": "Black Forest Labs",
+  "canonical_url": "https://plykit.ai/flux-2",
+  "modes": [
+    "reference-to-image",
+    "text-to-image"
+  ],
+  "credit_summary_en": "40 credits per catalog edit across 8 aspect ratios (120 free starter credits fund three runs; dedicated flux route quotes 50 credits).",
+  "prompt_count": 4,
+  "prompts": [
+    {
+      "id": "flux-2-qs-1",
+      "title_en": "flux-2-qs-1",
+      "title_zh": "咖啡杯暖焰光影重塑",
+      "mode": "reference-to-image",
+      "file": "prompts/flux-2-qs-1.md"
+    },
+    {
+      "id": "flux-2-qs-2",
+      "title_en": "flux-2-qs-2",
+      "title_zh": "21:9 电影宽银幕重构",
+      "mode": "reference-to-image",
+      "file": "prompts/flux-2-qs-2.md"
+    },
+    {
+      "id": "flux-2-qs-3",
+      "title_en": "flux-2-qs-3",
+      "title_zh": "单图台面材质换景",
+      "mode": "reference-to-image",
+      "file": "prompts/flux-2-qs-3.md"
+    },
+    {
+      "id": "flux-2-qs-4",
+      "title_en": "flux-2-qs-4",
+      "title_zh": "昼转暮光影过渡帧",
+      "mode": "reference-to-image",
+      "file": "prompts/flux-2-qs-4.md"
+    }
+  ]
+}
